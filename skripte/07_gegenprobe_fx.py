@@ -1,12 +1,8 @@
 import pandas as pd
-from laden import fx_laden
+from laden import fx_laden, fx_laden_bundesbank
 
-ecb = pd.read_csv("daten/gegenprobe/eurofxref-hist.csv",
-                  usecols=["Date", "USD"], na_values="N/A")
-ecb = ecb.rename(columns={"Date": "datum", "USD": "usd_ecb"})
-ecb["datum"] = pd.to_datetime(ecb["datum"])
-
-v = fx_laden().merge(ecb, on="datum", how="outer")
+ecb = fx_laden().rename(columns={"usd_je_eur": "usd_ecb"})
+v = fx_laden_bundesbank().merge(ecb, on="datum", how="outer")
 v = v[(v["datum"] >= "2017-08-17") & (v["datum"] <= "2026-09-30")]
 
 nur_bbk = v["usd_je_eur"].notna() & v["usd_ecb"].isna()
