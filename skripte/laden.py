@@ -22,12 +22,20 @@ def btc_laden():
     return df[["datum", "close"]].rename(columns={"close": "btc_usd"})
 
 
-def fx_laden():
-    fx = pd.read_csv("daten/roh/Bundesbank.csv", sep=";", encoding="utf-8-sig",
+def fx_laden_bundesbank():
+    fx = pd.read_csv("daten/gegenprobe/Bundesbank.csv", sep=";", encoding="utf-8-sig",
                      usecols=["TIME_PERIOD", "OBS_VALUE"], na_values=".")
     fx = fx.rename(columns={"TIME_PERIOD": "datum", "OBS_VALUE": "usd_je_eur"})
     fx["datum"] = pd.to_datetime(fx["datum"])
     return fx
+
+
+def fx_laden():
+    fx = pd.read_csv("daten/roh/eurofxref-hist.csv",
+                     usecols=["Date", "USD"], na_values="N/A")
+    fx = fx.rename(columns={"Date": "datum", "USD": "usd_je_eur"})
+    fx["datum"] = pd.to_datetime(fx["datum"])
+    return fx.sort_values("datum").reset_index(drop=True)
 
 
 def _datum_lesen(text):
