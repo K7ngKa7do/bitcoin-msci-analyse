@@ -1,0 +1,4 @@
+Lag-1-Autokorrelation  NAV in USD: -0.006  EZB-Kurs: -0.015  ETF in EUR: -0.099
+Korrelation EZB-Kurs (Tag t) mit NAV in USD (Tag t-1): 0.215
+ETF in EUR Jahresvolatilität: 16.31 %  mit Lo-Korrektur Lag 1: 14.62 %
+ETF in USD Jahresvolatilität: 15.82 %  mit Lo-Korrektur Lag 1: 15.72 %

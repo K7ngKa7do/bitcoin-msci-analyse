@@ -1,0 +1,9 @@
+n = 17 | Mittel Differenz: 60.89 % | Median: 48.0 %
+KS-Test: D = 0.1192 p = 0.9458
+Regel: t-Test | t = 2.957 p = 0.0093
+H0 verworfen
+5 %: p t-Test = 0.0093, p Wilcoxon = 0.0067
+10 %: p t-Test = 0.0093, p Wilcoxon = 0.0067
+15 %: p t-Test = 0.0093, p Wilcoxon = 0.0067
+20 %: p t-Test = 0.0093, p Wilcoxon = 0.0067
+50 %: p t-Test = 0.0093, p Wilcoxon = 0.0067

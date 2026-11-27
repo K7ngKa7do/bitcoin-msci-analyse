@@ -52,7 +52,7 @@ print("Doppelte Tage:", etf["datum"].duplicated().sum())
 fenster = etf[(etf["datum"] >= "2017-08-17") & (etf["datum"] <= "2026-09-30")]
 print("Tage im Fenster:", len(fenster))
 
-wochentag = fenster["datum"].dt.dayofweek
+wochentag = fenster["datum"].dt.day_of_week
 print("Wochenend-Einträge:", (wochentag >= 5).sum())
 print(fenster[wochentag >= 5])
 

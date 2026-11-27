@@ -1,0 +1,10 @@
+pearson
+                     Bitcoin (EUR)  ETF (EUR)  EZB-Kurs USD je EUR
+Bitcoin (EUR)                1.000       0.28               -0.044
+ETF (EUR)                    0.280       1.00               -0.290
+EZB-Kurs USD je EUR         -0.044      -0.29                1.000
+spearman
+                     Bitcoin (EUR)  ETF (EUR)  EZB-Kurs USD je EUR
+Bitcoin (EUR)                1.000      0.258               -0.088
+ETF (EUR)                    0.258      1.000               -0.314
+EZB-Kurs USD je EUR         -0.088     -0.314                1.000

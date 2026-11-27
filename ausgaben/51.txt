@@ -1,0 +1,26 @@
+Anzahl durchgefuehrter Tests: 16 | Bonferroni-Grenze = 0,05 / 16 = 0.00313
+    zaehlweise    dauer   n  mittel_diff  median_diff   ks_p                  test      p    p_t  p_wilcoxon p<0,05 p<Bonferroni               bereich
+M1 Zufallstage  1 Monat  20       0.8957      -4.1539 0.3633                t-Test 0.8503 0.8503      0.4749   nein         nein      KI -8.9 bis 10.7
+M1 Zufallstage 6 Monate  19      28.6729      15.8193 0.4477                t-Test 0.0883 0.0883      0.1232   nein         nein      KI -4.8 bis 62.1
+M1 Zufallstage   1 Jahr  17      60.8860      48.0040 0.9458                t-Test 0.0093 0.0093      0.0067     ja         nein     KI 17.2 bis 104.5
+M1 Zufallstage  2 Jahre  15     150.3474      60.7326 0.0847                t-Test 0.0421 0.0421      0.0067     ja         nein      KI 6.2 bis 294.5
+M1 Zufallstage  3 Jahre  13     221.4000     130.0962 0.1942                t-Test 0.0164 0.0164      0.0005     ja         nein     KI 48.3 bis 394.5
+M1 Zufallstage  4 Jahre  11     422.2045     304.2485 0.8136                t-Test 0.0023 0.0023      0.0010     ja           ja    KI 189.9 bis 654.5
+M1 Zufallstage  5 Jahre  10     458.7012     359.8180 0.6463                t-Test 0.0055 0.0055      0.0098     ja         nein    KI 172.7 bis 744.7
+M1 Zufallstage  6 Jahre   7     976.7660     822.7647 0.1172                t-Test 0.0208 0.0208      0.0156     ja         nein   KI 208.3 bis 1745.2
+M1 Zufallstage  7 Jahre   5    1419.1616    1426.2018 0.9931                t-Test 0.0000 0.0000      0.0625     ja           ja  KI 1251.9 bis 1586.4
+M1 Zufallstage  8 Jahre   4    1635.6432    1602.9849 0.7940                t-Test 0.0643 0.0643      0.1250   nein         nein  KI -181.1 bis 3452.4
+M1 Zufallstage  9 Jahre   1    1642.7307    1642.7307    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+  M2 luckenlos  1 Monat 107       4.1144       1.1581 0.0379                t-Test 0.0689 0.0689      0.3859   nein         nein       KI -0.3 bis 8.5
+  M2 luckenlos 6 Monate  18      32.4793       8.5118 0.1276                t-Test 0.1709 0.1709      0.5798   nein         nein     KI -15.4 bis 80.4
+  M2 luckenlos   1 Jahr   9      50.6488      42.1448 0.7095                t-Test 0.1654 0.1654      0.1641   nein         nein    KI -25.9 bis 127.2
+  M2 luckenlos  2 Jahre   4     158.5905     206.6734 0.8655                t-Test 0.1200 0.1200      0.2500   nein         nein    KI -75.4 bis 392.6
+  M2 luckenlos  3 Jahre   3     103.1993      97.3059 0.9943                t-Test 0.0644 0.0644      0.2500   nein         nein    KI -15.3 bis 221.7
+  M2 luckenlos  4 Jahre   2     491.6716     491.6716 0.9992                t-Test 0.4140 0.4140      0.5000   nein         nein KI -4261.1 bis 5244.4
+  M2 luckenlos  5 Jahre   1     443.5342     443.5342    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+  M2 luckenlos  6 Jahre   1     487.8160     487.8160    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+  M2 luckenlos  7 Jahre   1    1245.8070    1245.8070    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+  M2 luckenlos  8 Jahre   1    2470.6353    2470.6353    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+  M2 luckenlos  9 Jahre   1    1216.7702    1216.7702    NaN nicht testbar (n = 1)    NaN    NaN         NaN      -            -                   NaN
+
+Hinweis: der p-Wert gilt fuer jede Mischung 5-50 % gleich (Mischung - ETF = w * (BTC - ETF)).

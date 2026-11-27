@@ -1,0 +1,37 @@
+Jahre: 9.126  N: 252.1
+
+0% Bitcoin: Rendite p. a. 12.92%, Volatilität p. a. 16.31%
+  max. Drawdown -33.90%: Peak 2020-02-19, Tief 2020-03-23, erholt 2021-01-07 nach 290 Tagen
+  Phasen ab 10%: 4, davon offen 0, Erholung Median 236 Tage
+  Phasen ab 20%: 2, davon offen 0, Erholung Median 236 Tage
+  Gegenprobe Kalendertage: max. Drawdown -33.90%, Tief 2020-03-23, erholt nach 290 Tagen
+
+5% Bitcoin: Rendite p. a. 16.03%, Volatilität p. a. 20.54%
+  max. Drawdown -33.94%: Peak 2020-02-14, Tief 2020-03-23, erholt 2020-11-11 nach 233 Tagen
+  Phasen ab 10%: 7, davon offen 0, Erholung Median 176 Tage
+  Phasen ab 20%: 4, davon offen 0, Erholung Median 204 Tage
+  Gegenprobe Kalendertage: max. Drawdown -33.94%, Tief 2020-03-23, erholt nach 233 Tagen
+
+10% Bitcoin: Rendite p. a. 18.58%, Volatilität p. a. 25.93%
+  max. Drawdown -42.09%: Peak 2021-11-08, Tief 2022-12-28, erholt 2024-02-26 nach 425 Tagen
+  Phasen ab 10%: 8, davon offen 1, Erholung Median 127 Tage
+  Phasen ab 20%: 6, davon offen 1, Erholung Median 197 Tage
+  Gegenprobe Kalendertage: max. Drawdown -42.09%, Tief 2022-12-28, erholt nach 425 Tagen
+
+15% Bitcoin: Rendite p. a. 20.76%, Volatilität p. a. 30.62%
+  max. Drawdown -49.11%: Peak 2021-11-08, Tief 2022-12-28, erholt 2024-02-28 nach 427 Tagen
+  Phasen ab 10%: 10, davon offen 1, Erholung Median 87 Tage
+  Phasen ab 20%: 6, davon offen 1, Erholung Median 233 Tage
+  Gegenprobe Kalendertage: max. Drawdown -49.11%, Tief 2022-12-28, erholt nach 427 Tagen
+
+20% Bitcoin: Rendite p. a. 22.65%, Volatilität p. a. 34.61%
+  max. Drawdown -54.00%: Peak 2021-11-08, Tief 2022-12-28, erholt 2024-02-28 nach 427 Tagen
+  Phasen ab 10%: 9, davon offen 1, Erholung Median 80 Tage
+  Phasen ab 20%: 5, davon offen 1, Erholung Median 276 Tage
+  Gegenprobe Kalendertage: max. Drawdown -54.00%, Tief 2022-12-28, erholt nach 427 Tagen
+
+50% Bitcoin: Rendite p. a. 30.77%, Volatilität p. a. 50.59%
+  max. Drawdown -67.01%: Peak 2021-11-08, Tief 2022-12-28, erholt 2024-02-28 nach 427 Tagen
+  Phasen ab 10%: 13, davon offen 1, Erholung Median 22 Tage
+  Phasen ab 20%: 7, davon offen 1, Erholung Median 94 Tage
+  Gegenprobe Kalendertage: max. Drawdown -67.01%, Tief 2022-12-28, erholt nach 427 Tagen

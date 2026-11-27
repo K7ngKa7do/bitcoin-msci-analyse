@@ -1,0 +1,6 @@
+Bitcoin n = 2300  Schiefe: -0.188  Wölbung: 6.902
+  Jarque-Bera: 4578.8  p: 0.0
+  Shapiro-Wilk W: 0.9236  p: 1.1098806434312871e-32
+ETF n = 2300  Schiefe: -0.759  Wölbung: 14.161
+  Jarque-Bera: 19439.9  p: 0.0
+  Shapiro-Wilk W: 0.8825  p: 1.2062454063796181e-38

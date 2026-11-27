@@ -1,0 +1,7 @@
+KI der mittleren Tagesrendite je Mischung (Variante A, Buy-and-Hold ab 17.08.2017)
+  0 % BTC: n = 2300, KS p = 2.02e-15, Mittel = 0.0535 %, KI = [0.0115 %; 0.0955 %]
+  5 % BTC: n = 2300, KS p = 3.78e-10, Mittel = 0.0674 %, KI = [0.0146 %; 0.1203 %]
+ 10 % BTC: n = 2300, KS p = 1.05e-10, Mittel = 0.0811 %, KI = [0.0143 %; 0.1478 %]
+ 15 % BTC: n = 2300, KS p = 5.23e-12, Mittel = 0.0935 %, KI = [0.0147 %; 0.1724 %]
+ 20 % BTC: n = 2300, KS p = 1.65e-11, Mittel = 0.1049 %, KI = [0.0158 %; 0.1940 %]
+ 50 % BTC: n = 2300, KS p = 9.51e-14, Mittel = 0.1576 %, KI = [0.0274 %; 0.2879 %]

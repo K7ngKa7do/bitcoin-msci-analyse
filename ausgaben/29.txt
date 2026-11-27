@@ -1,0 +1,6 @@
+Tagesrenditen n = 2300
+Pearson r = 0.2801  p-Wert = 9.846383623487444e-43
+  95-%-KI von r: 0.242 bis 0.3174
+  t = 13.99  Freiheitsgrade = 2298
+Spearman rho = 0.2581  p-Wert = 2.6070652235905006e-36
+Kovarianz = 0.00012039144315674808

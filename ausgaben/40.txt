@@ -1,0 +1,6 @@
+ETF-Abstiegsphasen ab 10%: 4 Phasen, 233 Tage
+  Krisentage  Pearson r = 0.519  n = 233  mittlere Bitcoin-Rendite: -0.658%
+  übrige Tage Pearson r = 0.205  n = 2067  mittlere Bitcoin-Rendite: 0.318%
+ETF-Abstiegsphasen ab 20%: 2 Phasen, 61 Tage
+  Krisentage  Pearson r = 0.635  n = 61  mittlere Bitcoin-Rendite: -0.836%
+  übrige Tage Pearson r = 0.233  n = 2239  mittlere Bitcoin-Rendite: 0.248%

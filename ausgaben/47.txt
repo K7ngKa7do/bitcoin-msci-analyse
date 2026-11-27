@@ -1,0 +1,24 @@
+
+A gemeinsame Tage: 2301 Zeilen, 252.1 pro Jahr | Haupttest 1 Jahr: n = 17, KS p = 0.946, t-Test p = 0.0093
+    0 %: Vola 16.31 % | max. DD -33.90 % | Median 1 Jahr 12.6 %
+    5 %: Vola 20.54 % | max. DD -33.94 % | Median 1 Jahr 15.0 %
+   10 %: Vola 25.93 % | max. DD -42.09 % | Median 1 Jahr 15.4 %
+   15 %: Vola 30.62 % | max. DD -49.11 % | Median 1 Jahr 17.8 %
+   20 %: Vola 34.61 % | max. DD -54.00 % | Median 1 Jahr 21.4 %
+   50 %: Vola 50.59 % | max. DD -67.01 % | Median 1 Jahr 36.6 %
+
+B Vortageswert: 3332 Zeilen, 365.1 pro Jahr | Haupttest 1 Jahr: n = 17, KS p = 0.952, t-Test p = 0.0100
+    0 %: Vola 16.32 % | max. DD -33.90 % | Median 1 Jahr 12.6 %
+    5 %: Vola 20.47 % | max. DD -33.94 % | Median 1 Jahr 15.0 %
+   10 %: Vola 25.87 % | max. DD -42.09 % | Median 1 Jahr 15.4 %
+   15 %: Vola 30.59 % | max. DD -49.11 % | Median 1 Jahr 15.8 %
+   20 %: Vola 34.61 % | max. DD -54.00 % | Median 1 Jahr 19.1 %
+   50 %: Vola 50.80 % | max. DD -67.01 % | Median 1 Jahr 36.6 %
+
+C Wochenmittel: 477 Zeilen, 52.3 pro Jahr | Haupttest 1 Jahr: n = 17, KS p = 0.850, t-Test p = 0.0098
+    0 %: Vola 12.57 % | max. DD -30.36 % | Median 1 Jahr 10.3 %
+    5 %: Vola 16.96 % | max. DD -31.42 % | Median 1 Jahr 11.9 %
+   10 %: Vola 22.10 % | max. DD -41.33 % | Median 1 Jahr 13.6 %
+   15 %: Vola 26.45 % | max. DD -48.36 % | Median 1 Jahr 15.3 %
+   20 %: Vola 30.12 % | max. DD -53.25 % | Median 1 Jahr 17.6 %
+   50 %: Vola 44.59 % | max. DD -66.30 % | Median 1 Jahr 33.6 %

@@ -1,0 +1,13 @@
+  0 %: Vola 16.31 % | max. DD -33.90 % (Tief 2020-03-23, erholt 2021-01-07) | Erholung 290 Tage | Median 1 J. 12.6 % | Verlust 1 J. 11.8 %
+  5 %: Vola 20.54 % | max. DD -33.94 % (Tief 2020-03-23, erholt 2020-11-11) | Erholung 233 Tage | Median 1 J. 15.0 % | Verlust 1 J. 11.8 %
+ 10 %: Vola 25.93 % | max. DD -42.09 % (Tief 2022-12-28, erholt 2024-02-26) | Erholung 425 Tage | Median 1 J. 15.4 % | Verlust 1 J. 11.8 %
+ 15 %: Vola 30.62 % | max. DD -49.11 % (Tief 2022-12-28, erholt 2024-02-28) | Erholung 427 Tage | Median 1 J. 17.8 % | Verlust 1 J. 11.8 %
+ 20 %: Vola 34.61 % | max. DD -54.00 % (Tief 2022-12-28, erholt 2024-02-28) | Erholung 427 Tage | Median 1 J. 21.4 % | Verlust 1 J. 17.6 %
+ 50 %: Vola 50.59 % | max. DD -67.01 % (Tief 2022-12-28, erholt 2024-02-28) | Erholung 427 Tage | Median 1 J. 36.6 % | Verlust 1 J. 23.5 %
+
+Bewertung (D21): 1 = Daumen hoch, 0 = runter; gleich = runter
+  5 %: K1 1 K2 0 K3 0 K4 1 K5 0 -> 2/5 eher nicht
+ 10 %: K1 1 K2 0 K3 0 K4 0 K5 0 -> 1/5 eher nicht
+ 15 %: K1 1 K2 0 K3 0 K4 0 K5 0 -> 1/5 eher nicht
+ 20 %: K1 1 K2 0 K3 0 K4 0 K5 0 -> 1/5 eher nicht
+ 50 %: K1 1 K2 0 K3 0 K4 0 K5 0 -> 1/5 eher nicht

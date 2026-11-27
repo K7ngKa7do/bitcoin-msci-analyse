@@ -1,0 +1,6 @@
+0% Bitcoin: Endwert 30,305 EUR, Gesamtrendite 203.05%, Bitcoin-Anteil am Ende 0.0%
+5% Bitcoin: Endwert 38,841 EUR, Gesamtrendite 288.41%, Bitcoin-Anteil am Ende 25.9%
+10% Bitcoin: Endwert 47,377 EUR, Gesamtrendite 373.77%, Bitcoin-Anteil am Ende 42.4%
+15% Bitcoin: Endwert 55,913 EUR, Gesamtrendite 459.13%, Bitcoin-Anteil am Ende 53.9%
+20% Bitcoin: Endwert 64,449 EUR, Gesamtrendite 544.49%, Bitcoin-Anteil am Ende 62.4%
+50% Bitcoin: Endwert 115,666 EUR, Gesamtrendite 1056.66%, Bitcoin-Anteil am Ende 86.9%
