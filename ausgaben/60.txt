@@ -1,0 +1,2 @@
+Uebrige Tage | r = 0.205 | n = 2067
+Krisentage (ETF faellt mind. 10 %) | r = 0.519 | n = 233

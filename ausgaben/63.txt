@@ -1,0 +1,5 @@
+5 % BTC | [1, 0, 0, 1, 0] | 2 /5 eher nicht
+10 % BTC | [1, 0, 0, 0, 0] | 1 /5 eher nicht
+15 % BTC | [1, 0, 0, 0, 0] | 1 /5 eher nicht
+20 % BTC | [1, 0, 0, 0, 0] | 1 /5 eher nicht
+50 % BTC | [1, 0, 0, 0, 0] | 1 /5 eher nicht

@@ -1,0 +1,5 @@
+Zeitraeume: 17
+Paare gesamt: 136 | davon ueberschneiden sich: 24
+ohne Ueberschneidung: 7
+t-Test alle 17 : p = 0.0093
+t-Test nur 7 : p = 0.0831
