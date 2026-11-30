@@ -33,6 +33,7 @@ Die Schritte folgen der Roadmap aus der Vorlesung: Daten sammeln → explorieren
 | 35–36, 40 | Portfolios | Wertverlauf der Mischungen, Rendite, Schwankung, maximaler Drawdown und Erholung, Korrelation in Krisen |
 | 41–49 | Analyse und Tests | 20 Zufallstage, Gewinn je Haltedauer, **Haupttest nach 1 Jahr**, Konfidenzintervalle, Bewertung, Sparplan 125 €/Monat, Datenvarianten A/B/C, Gegenprobe mit allen Starttagen, Bilder |
 | 50–51 | Alle Haltedauern | Gewinn für jeden einzelnen Zeitraum (Zufallstage und lückenlos), ein Test je Haltedauer mit Bonferroni-Grenze |
+| 52–63 | Grafiken | Zu jeder Ergebnis-Aussage ein Bild: Überschneidung der Zeiträume, Konfidenzintervalle, Gewinn und Verlust je Haltedauer, Einstiegszeitpunkt, Zufallstage gegen alle Starttage, Varianten A/B/C, p-Werte mit Bonferroni-Grenze, Sparplan, Krisen-Korrelation, Kalenderjahre, Zufallstage, Bewertung |
 
 Nummern 37–39 gibt es nicht mehr (ersetzt durch 42–45 und 48).
 
@@ -54,6 +55,7 @@ Skript 51 braucht vorher die Ausgabe von Skript 50 (`ausgaben/50_gewinn_je_zeitr
 ## Stand
 
 - Rechnung abgeschlossen (27.11.2026); alle Zahlen mit einer unabhängigen Gegenrechnung geprüft.
+- Grafiken zu allen Ergebnissen ergänzt (30.11.2026, Skripte 52–63).
 - Es folgen: Streamlit-Dashboard, SQLite-Datenbank, Bericht (Abgabe 21.01.2027), Präsentation (28.01.2027).
 
 ## Hinweis zur KI-Nutzung
