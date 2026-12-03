@@ -140,3 +140,54 @@ ergebnisse.to_csv(
 
 print("\n=== PRÜFUNG ABGESCHLOSSEN ===")
 print("Prüfergebnisse wurden gespeichert!")
+
+
+# === 12. FEHLENDE WERKTAGE IM PROJEKTZEITRAUM ===
+
+projekt_start = "2017-08-17"
+projekt_ende = "2026-09-30"
+
+# ETF-Daten auf den Projektzeitraum begrenzen
+projekt_daten = daten[
+    daten["datum"].between(projekt_start, projekt_ende)
+].copy()
+
+# Alle Werktage im Projektzeitraum erstellen
+werktage_projekt = pd.date_range(
+    start=projekt_start,
+    end=projekt_ende,
+    freq="B"
+)
+
+# Vorhandene ETF-Daten ermitteln
+vorhandene_tage_projekt = pd.DatetimeIndex(
+    projekt_daten["datum"].dropna().unique()
+)
+
+# Fehlende Werktage identifizieren
+fehlende_werktage_projekt = werktage_projekt.difference(
+    vorhandene_tage_projekt
+)
+
+print("\n=== ETF - PROJEKTZEITRAUM ===")
+print("Anzahl der Beobachtungen:", len(projekt_daten))
+
+print("\nFehlende Werktage:", len(fehlende_werktage_projekt))
+
+print("\nErste 20 fehlende Werktage:")
+print(fehlende_werktage_projekt[:20])
+
+# ETF-Beobachtungen am Wochenende prüfen
+wochenend_daten = projekt_daten[
+    projekt_daten["datum"].dt.day_of_week >= 5
+]
+
+print("\nETF-Beobachtungen am Wochenende:")
+print(wochenend_daten[["datum", "nav"]].to_string(index=False))
+
+
+# Alle fehlenden Werktage im Projektzeitraum anzeigen
+print("\n=== ALLE FEHLENDEN ETF-WERKTAGE ===")
+
+for datum in fehlende_werktage_projekt:
+    print(datum.strftime("%Y-%m-%d"))

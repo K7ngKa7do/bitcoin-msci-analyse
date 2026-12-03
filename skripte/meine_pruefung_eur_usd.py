@@ -142,3 +142,11 @@ fehlende_werktage_projekt = projekt_daten[
 
 print("\nErste fehlende Werktage im Projektzeitraum:")
 print(fehlende_werktage_projekt["datum"].head(15))
+
+
+print("\n=== FEHLENDE WERKTAGE IM PROJEKTZEITRAUM ===")
+print("Anzahl:", len(fehlende_werktage_projekt))
+
+# Alle fehlenden Werktage im Projektzeitraum anzeigen
+print("\n=== ALLE FEHLENDEN WERKTAGE ===")
+print(fehlende_werktage_projekt["datum"].dt.strftime("%Y-%m-%d").to_string(index=False))
