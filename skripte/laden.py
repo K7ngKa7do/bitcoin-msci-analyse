@@ -22,6 +22,16 @@ def btc_laden():
     return df[["datum", "close"]].rename(columns={"close": "btc_usd"})
 
 
+def btc_voll_laden():
+    dateien = sorted(glob.glob("daten/roh/binance_btcusdt/*.csv"))
+    teile = [pd.read_csv(d, header=None, names=BTC_SPALTEN) for d in dateien]
+    df = pd.concat(teile, ignore_index=True)
+    ms = df["open_time"].where(df["open_time"] < 10**15, df["open_time"] // 1000)
+    df["datum"] = pd.to_datetime(ms, unit="ms")
+    return df[["datum", "open", "high", "low", "close", "volume", "quote_volume",
+               "trades", "taker_buy_base", "taker_buy_quote"]]
+
+
 def fx_laden_bundesbank():
     fx = pd.read_csv("daten/gegenprobe/Bundesbank.csv", sep=";", encoding="utf-8-sig",
                      usecols=["TIME_PERIOD", "OBS_VALUE"], na_values=".")
