@@ -6,6 +6,7 @@ charset-normalizer==3.5.2
 click==8.5.0
 contourpy==1.4.0
 cycler==0.12.1
+dnspython==2.9.2
 et_xmlfile==2.0.0
 fonttools==4.68.0
 h11==0.16.0
@@ -19,7 +20,9 @@ MarkupSafe==3.0.4
 matplotlib==3.11.2
 narwhals==2.27.1
 numpy==2.5.4
+numpy-typing-compat==20260602.2.5
 openpyxl==3.1.5
+optype==0.19.0
 packaging==26.3
 pandas==3.1.0
 pandas-stubs==3.1.0.261029
@@ -27,6 +30,7 @@ pillow==13.0.0
 protobuf==7.36.2
 pyarrow==26.0.0
 pydeck==0.9.3
+pymongo==4.20.3
 pyparsing==3.3.3
 python-dateutil==3.0.0
 python-multipart==0.0.32
@@ -34,6 +38,7 @@ referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
 scipy==1.18.1
+scipy-stubs==1.18.1.1
 seaborn==0.13.2
 six==1.17.0
 starlette==1.10.0
